@@ -11,11 +11,12 @@ Alternatively to use the prebuilt image first login into the GitHub package repo
 ```bash
 # docker login docker.pkg.github.com
 docker pull docker.pkg.github.com/epiforecasts/epinow/epinow:latest
+docker tag docker.pkg.github.com/epiforecasts/epinow/epinow:latest epinow
 ```
 To run the docker image run:
 
 ``` bash
-docker run -d -p 8787:8787 --name epinow -e USER=epinow -e PASSWORD=epinow docker.pkg.github.com/epiforecasts/epinow/epinow:latest
+docker run -d -p 8787:8787 --name epinow -e USER=epinow -e PASSWORD=epinow epinow
 ```
 
 The rstudio client can be found on port :8787 at your local machines ip.
