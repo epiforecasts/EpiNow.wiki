@@ -15,7 +15,7 @@ docker pull docker.pkg.github.com/epiforecasts/epinow/epinow:latest
 To run the docker image run:
 
 ``` bash
-docker run -d -p 8787:8787 --name epinow -e USER=epinow -e PASSWORD=epinow epinow
+docker run -d -p 8787:8787 --name epinow -e USER=epinow -e PASSWORD=epinow docker.pkg.github.com/epiforecasts/epinow/epinow:latest
 ```
 
 The rstudio client can be found on port :8787 at your local machines ip.
